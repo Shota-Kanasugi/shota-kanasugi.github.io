@@ -151,12 +151,12 @@ export default function ResearcherHomepage() {
       ja: "金杉 翔太 (Shota Kanasugi)",
     },
     title: {
-      en: "Ph.D. Researcher",
-      ja: "博士(理学)・研究員",
+      en: "Ph.D., Principal Researcher",
+      ja: "博士(理学)・主任研究員",
     },
     affiliation: {
-      en: "Fujitsu Ltd. (Quantum Laboratory)",
-      ja: "富士通株式会社 (量子研究所)",
+      en: "Quantum Laboratory, Fujitsu Limited",
+      ja: "富士通株式会社 量子研究所",
     },
     affiliationUrl: {
       en: "https://global.fujitsu/en-global/technology/research/quantum",
@@ -195,6 +195,138 @@ export default function ResearcherHomepage() {
   };
 
   const news = [
+    {
+      date: "2026.11.25",
+      type: "publication",
+      text: {
+        en: "A co-authored paper on the quantum algorithm for energy difference estimation in the early-FTQC era has been posted on arXiv.",
+        ja: "Early-FTQC向けエネルギー差分推定アルゴリズムに関する共著論文が arXiv に公開されました。",
+      },
+      url: {
+        en: "https://arxiv.org/abs/2611.34266v1",
+        ja: "https://arxiv.org/abs/2611.34266v1",
+      }
+    },
+    {
+      date: "2026.11.15",
+      type: "media",
+      text: {
+        en: "Contributed an article on high-accuracy quantum chemistry in the Early-FTQC era to the November 2026 issue of Fine Chemical.",
+        ja: "「月刊ファインケミカル」2026年11月号に、Early-FTQC時代の高精度量子化学計算に関する解説記事を寄稿しました。",
+      },
+      url: {
+        en: "https://www.cmcbooks.co.jp/products/detail.php?product_id=116416",
+        ja: "https://www.cmcbooks.co.jp/products/detail.php?product_id=116416",
+      }
+    },
+    {
+      date: "2026.10.28",
+      type: "publication",
+      text: {
+        en: "A paper on molecular Hamiltonian optimization and resource estimation for early fault-tolerant quantum chemistry has been accepted to PRX Quantum.",
+        ja: "Early-FTQC 量子化学計算に向けた分子ハミルトニアン最適化とリソース推定に関する論文が PRX Quantum にアクセプトされました。",
+      },
+      url: {
+        en: "https://journals.aps.org/prxquantum/accepted/10.1103/863w-jxzp",
+        ja: "https://journals.aps.org/prxquantum/accepted/10.1103/863w-jxzp",
+      }
+    },
+    {
+      date: "2026.10.13",
+      type: "publication",
+      text: {
+        en: "A paper on a quantum Krylov algorithm, in collaboration with QunaSys, has been published on npj Quantum Information.",
+        ja: "量子Krylovアルゴリズムに関する論文（QunaSysとの共同研究成果）が npj Quantum Information にて出版されました。",
+      },
+      url: {
+        en: "https://www.nature.com/articles/s41534-026-01384-y",
+        ja: "https://www.nature.com/articles/s41534-026-01384-y",
+      }
+    },
+    {
+      date: "2026.10.02",
+      type: "publication",
+      text: {
+        en: "A co-authored paper on the quantum selected configuration interaction (QSCI) method has been posted on arXiv.",
+        ja: "量子選択配置間相互作用法（QSCI）に関する共著論文が arXiv に公開されました。",
+      },
+      url: {
+        en: "https://arxiv.org/abs/2610.03114",
+        ja: "https://arxiv.org/abs/2610.03114",
+      }
+    },
+    {
+      date: "2026.10.01",
+      type: "cv",
+      text: {
+        en: "Promoted to a principal researcher at Fujitsu Research.",
+        ja: "富士通研究所の主任研究員に昇進しました。",
+      },
+      url: {
+        en: "",
+        ja: "",
+      },
+    },
+    {
+      date: "2026.09.21",
+      type: "talk",
+      text: {
+        en: "Gave an invited presentation at the international workshop QRE2026 held in Toronto.",
+        ja: "トロントで開催された国際ワークショップQRE2026にて招待講演を行いました。",
+      },
+      url: {
+        en: "https://www.quantumresource.org/",
+        ja: "https://www.quantumresource.org/",
+      },
+    },
+    {
+      date: "2026.09.01",
+      type: "publication",
+      text: {
+        en: "A co-authored paper on the fast-forwardability theory, in collaboration with QunaSys, has been published in Physical Review Research.",
+        ja: "Fast-forwardability理論に関するQunaSysとの共著論文が Physical Review Research にて出版されました。",
+      },
+      url: {
+        en: "https://journals.aps.org/prresearch/abstract/10.1103/zzry-8h81",
+        ja: "https://journals.aps.org/prresearch/abstract/10.1103/zzry-8h81",
+      }
+    },
+    {
+      date: "2026.07.01",
+      type: "talk",
+      text: {
+        en: "Gave an invited presentation at the QPARC Research Seminar.",
+        ja: "QPARC論文共有会で招待講演を行いました。",
+      },
+      url: {
+        en: "https://www.qparc.qunasys.com/en/",
+        ja: "https://www.qparc.qunasys.com/jp/",
+      },
+    },
+    {
+      date: "2026.06.19",
+      type: "cv",
+      text: {
+        en: "Received a Fujitsu Headquarters Award for research achievements in early fault-tolerant quantum computational chemistry.",
+        ja: "Early-FTQC 量子化学計算に関する研究業績により、富士通本部表彰を受賞しました。",
+      },
+      url: {
+        en: "",
+        ja: "",
+      },
+    },
+    {
+      date: "2026.06.16",
+      type: "talk",
+      text: {
+        en: "Gave an invited presentation at the Q-LEAP Quantum AI seminar.",
+        ja: "Q-LEAP量子AIセミナーで招待講演を行いました。",
+      },
+      url: {
+        en: "https://qleap-qai.jp/seminar/guidance/post-3270163.html",
+        ja: "https://qleap-qai.jp/seminar/guidance/post-3270163.html",
+      },
+    },
     {
       date: "2026.04.09",
       type: "media",
@@ -312,12 +444,31 @@ export default function ResearcherHomepage() {
 
   const publications: Publication[] = [
     {
+      title: "Quantum Algorithm for Direct Estimation of Energy-Level Differences via Quantum Dynamics Simulation",
+      peerReviewed: false,
+      authors: ["Norifumi Matsumoto", "Yuya O. Nakagawa", "Shota Kanasugi", "Yuichiro Hidaka", "Kazunori Maruyama", "Hirotaka Oshima"],
+      venue: "arXiv:2611.34266, 2026",
+      links: [
+        { label: "arXiv", href: "https://arxiv.org/abs/2611.34266v1" },
+      ],
+    },
+    {
+      title: "Circuit growth and subspace read-out in quantum-selected configuration interaction: Separating the Hartree-Fock determinant",
+      peerReviewed: false,
+      authors: ["Ayaka Fujimoto", "Norifumi Matsumoto", "Shota Kanasugi", "Kazunori Maruyama", "Hirotaka Oshima"],
+      venue: "arXiv:2610.03114, 2026",
+      links: [
+        { label: "arXiv", href: "https://arxiv.org/abs/2610.03114" },
+      ],
+    },
+    {
       title: "STAR-Magic Mutation: Even More Efficient Analog Rotation Gates for Early Fault-Tolerant Quantum Computer",
       peerReviewed: false,
       authors: ["Riki Toshio", "Shota Kanasugi", "Jun Fujisaki", "Hirotaka Oshima", "Shintaro Sato", "Keisuke Fujii"],
       venue: "arXiv:2603.22891, 2026",
       links: [
         { label: "arXiv", href: "https://arxiv.org/abs/2603.22891" },
+        { label: "Code", href: "https://github.com/FujitsuResearch/star-v3" },
       ],
     },
     {
@@ -331,12 +482,24 @@ export default function ResearcherHomepage() {
       ],
     },
     {
-      title: "Mirror subspace diagonalization: A quantum Krylov algorithm with near-optimal sampling cost",
-      peerReviewed: false,
+      title: "Mirror subspace diagonalization: A real-time quantum Krylov algorithm with near-optimal sampling cost",
+      peerReviewed: true,
       authors: ["Shota Kanasugi", "Yuya O. Nakagawa", "Norifumi Matsumoto", "Yuichiro Hidaka", "Kazunori Maruyama", "Hirotaka Oshima"],
-      venue: "arXiv:2511.20998, 2025",
+      venue: "npj Quantum Information, 2026",
       links: [
+        { label: "Link", href: "https://www.nature.com/articles/s41534-026-01384-y" },
         { label: "arXiv", href: "https://arxiv.org/abs/2511.20998" },
+        { label: "Code", href: "https://github.com/FujitsuResearch/mirror-subspace-diagonalization" },
+      ],
+    },
+    {
+      title: "Fast-forwardability of qubit-mapped fermion models based on Cartan decomposition",
+      peerReviewed: true,
+      authors: ["Yuichiro Hidaka", "Shoichiro Tsutsui", "Shota Kanasugi", "Norifumi Matsumoto", "Kazunori Maruyama", "Hirotaka Oshima"],
+      venue: "Physical Review Research 8, 033251, 2026",
+      links: [
+        { label: "Link", href: "https://journals.aps.org/prresearch/abstract/10.1103/zzry-8h81" },
+        { label: "arXiv", href: "https://arxiv.org/abs/2502.04620" }
       ],
     },
     {
@@ -357,15 +520,6 @@ export default function ResearcherHomepage() {
       links: [
         { label: "Link", href: "https://journals.aps.org/prresearch/abstract/10.1103/PhysRevResearch.7.013254" },
         { label: "arXiv", href: "https://arxiv.org/abs/2409.07070" }
-      ],
-    },
-    {
-      title: "Fast-forwardability of Jordan-Wigner-transformed Fermion models based on Cartan decomposition",
-      peerReviewed: false,
-      authors: ["Yuichiro Hidaka", "Shoichiro Tsutsui", "Shota Kanasugi", "Norifumi Matsumoto", "Kazunori Maruyama", "Hirotaka Oshima"],
-      venue: "arXiv:2502.04620, 2025",
-      links: [
-        { label: "arXiv", href: "https://arxiv.org/abs/2502.04620" }
       ],
     },
     {
@@ -498,9 +652,24 @@ export default function ResearcherHomepage() {
 
   const workExperience = [
     {
-      period: "2022.04–Present",
+      period: "2026.10–Present",
       title: {
-        en: "Research Scientist",
+        en: "Principal Researcher",
+        ja: "主任研究員",
+      },
+      org: {
+        en: "Quantum Laboratory, Fujitsu Limited",
+        ja: "富士通株式会社 量子研究所",
+      },
+      description: {
+        en: "Research on quantum algorithms and computational methods.",
+        ja: "量子アルゴリズムおよび計算手法に関する研究に従事。",
+      },
+    },
+    {
+      period: "2022.04–2026.09",
+      title: {
+        en: "Researcher",
         ja: "研究員",
       },
       org: {
@@ -537,6 +706,21 @@ export default function ResearcherHomepage() {
   ];
 
   const awards = [
+    {
+      year: "2026.06",
+      title: {
+        en: "Headquarters Award",
+        ja: "本部表彰",
+      },
+      org: {
+        en: "Fujitsu Limited",
+        ja: "富士通株式会社",
+      },
+      description: {
+        en: "Received a Headquarters Award for research and development achievements in acceleration techniques for quantum chemistry simulations on early fault-tolerant quantum computers.",
+        ja: "初期誤り耐性量子コンピュータにおける量子化学計算の高速化技術に関する研究開発の業績により、本部表彰を受賞。",
+      },
+    },
     {
       year: "2019.09",
       title: {
@@ -645,6 +829,27 @@ export default function ResearcherHomepage() {
   ];
 
   const oralTalks = [
+    {
+      invited: true,
+      international: true,
+      title: {
+        en: "Efficient Analog Rotations for Partially Fault-Tolerant Quantum Computing",
+        ja: "Efficient Analog Rotations for Partially Fault-Tolerant Quantum Computing",
+      },
+      event: {
+        en: "Quantum Resource Estimation 2026",
+        ja: "Quantum Resource Estimation 2026",
+      },
+      venue: {
+        en: "Toronto, Canada",
+        ja: "カナダ トロント",
+      },
+      eventUrl: "https://www.quantumresource.org/",
+      date: {
+        en: "September 21 2026",
+        ja: "2026年9月21日",
+      },
+    },
     {
       invited: false,
       international: true,
@@ -1247,6 +1452,46 @@ export default function ResearcherHomepage() {
     {
       international: false,
       title: {
+        en: "Towards the realization of quantum chemistry simulations in the early fault-tolerant quantum computers",
+        ja: "初期誤り耐性量子コンピュータにおける量子化学計算の実現に向けて",
+      },
+      event: {
+        en: "QPARC Research Seminar",
+        ja: "QPARC論文共有会",
+      },
+      venue: {
+        en: "Online",
+        ja: "オンライン開催",
+      },
+      eventUrl: "https://www.qparc.qunasys.com/en/",
+      date: {
+        en: "July 1, 2026",
+        ja: "2026年7月1日",
+      },
+    },
+    {
+      international: false,
+      title: {
+        en: "Towards the realization of quantum chemistry simulations in the early fault-tolerant quantum computers",
+        ja: "初期誤り耐性量子コンピュータにおける量子化学計算の実現に向けて",
+      },
+      event: {
+        en: "87th Q-LEAP Quantum AI Seminar",
+        ja: "第87回 Q-LEAP量子AIセミナー",
+      },
+      venue: {
+        en: "Online",
+        ja: "オンライン開催",
+      },
+      eventUrl: "https://qleap-qai.jp/seminar/guidance/post-3270163.html",
+      date: {
+        en: "June 16, 2026",
+        ja: "2026年6月16日",
+      },
+    },
+    {
+      international: false,
+      title: {
         en: "Theory of anapole superconductivity in multi-band systems",
         ja: "多バンド系におけるアナポール超伝導の理論",
       },
@@ -1330,6 +1575,26 @@ export default function ResearcherHomepage() {
     {
       category: "article",
       title: {
+        en: "High-Accuracy Quantum Chemistry on Quantum Computers in the Early-FTQC Era",
+        ja: "Early-FTQC時代の量子コンピュータによる高精度量子化学計算",
+      },
+      source: {
+        en: "Fine Chemical",
+        ja: "月刊ファインケミカル",
+      },
+      date: "2026.11.15",
+      url: {
+        en: "https://www.cmcbooks.co.jp/products/detail.php?product_id=116416",
+        ja: "https://www.cmcbooks.co.jp/products/detail.php?product_id=116416",
+      },
+      description: {
+        en: "An article published on the the November 2026 issue of Fine Chemical about the quantum computational chemistry in the early-FTQC era.",
+        ja: "「月刊ファインケミカル」2026年11月号に掲載された、Early-FTQC量子化学計算に関する解説記事です。",
+      },
+    },
+    {
+      category: "article",
+      title: {
         en: "Breakthrough quantum technology slashes computational requirements for molecular modelling",
         ja: "Early-FTQC時代を切り拓く！富士通と大阪大学が化学材料計算の新技術で量子コンピューティングを加速",
       },
@@ -1350,7 +1615,7 @@ export default function ResearcherHomepage() {
     {
       category: "article",
       title: {
-        en: "How close are we to the practical application of quantum computers? What future does Fujitsu's latest 'STAR architecture' lead us to? (written in Japanese)",
+        en: "How Close Are We to Practical Quantum Computing? The Future Led by Fujitsu's Latest 'STAR Architecture'.",
         ja: "量子コンピュータの実用化はどこまで近づいた？富士通最新の「STARアーキテクチャ」が導く未来とは",
       },
       source: {
@@ -1359,7 +1624,7 @@ export default function ResearcherHomepage() {
       },
       date: "2026.04.07",
       url: {
-        en: "https://note.com/fujitsu_pr/n/n28bae2747f84",
+        en: "https://note.com/fujitsu_pr/n/n28bae2747f84?hl=en-US",
         ja: "https://note.com/fujitsu_pr/n/n28bae2747f84",
       },
       description: {
