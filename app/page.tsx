@@ -472,11 +472,12 @@ export default function ResearcherHomepage() {
       ],
     },
     {
-      title: "Enabling Chemically Accurate Quantum Phase Estimation in the Early Fault-Tolerant Regime",
+      title: "Enabling Chemically Accurate Quantum Phase Estimation in the Early Fault-Tolerant Regime via Unitary Weight Concentration",
       peerReviewed: false,
       authors: ["Shota Kanasugi", "Riki Toshio", "Kazunori Maruyama", "Hirotaka Oshima"],
-      venue: "arXiv:2603.22778, 2026",
+      venue: "PRX Quantum 7, 043061, 2026",
       links: [
+        { label: "Link", href: "https://journals.aps.org/prxquantum/abstract/10.1103/863w-jxzp" },
         { label: "arXiv", href: "https://arxiv.org/abs/2603.22778" },
         { label: "Code", href: "https://github.com/FujitsuResearch/early-ftqc-qpe-resource" },
       ],
